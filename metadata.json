@@ -1,0 +1,7 @@
+{
+  "name": "Copy of StatementScan AI",
+  "description": "A high-performance bank statement OCR tool that extracts and categorizes transactions from images and PDFs using Gemini's vision capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
